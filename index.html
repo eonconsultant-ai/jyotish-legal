@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jyotish — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Jyotish Android app by Koti AI Works.">
+<style>
+  :root { --ink: #1c1710; --muted: #6b5c48; --line: #e8d9bf; --accent: #b4551a; --bg: #fffaf0; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.65 -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+  }
+  header { border-bottom: 1px solid var(--line); padding: 28px 20px 20px; }
+  main, header > div { max-width: 760px; margin: 0 auto; }
+  h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: -0.01em; }
+  h2 { font-size: 20px; margin: 34px 0 8px; }
+  p, li { color: #2c2318; }
+  .lead { color: var(--muted); font-size: 15px; }
+  nav a { color: var(--accent); text-decoration: none; font-weight: 600; margin-right: 18px; }
+  nav a:hover { text-decoration: underline; }
+  .summary {
+    background: #fff; border: 1px solid var(--line); border-radius: 14px;
+    padding: 18px 20px; margin: 22px 0 4px;
+  }
+  .summary ul { margin: 8px 0 0; padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 15px; }
+  th, td { text-align: left; border: 1px solid var(--line); padding: 9px 11px; vertical-align: top; }
+  th { background: #fbf1e0; }
+  footer { border-top: 1px solid var(--line); margin-top: 44px; padding: 20px; color: var(--muted); font-size: 14px; }
+  code { background: #f4e8d4; padding: 1px 5px; border-radius: 5px; font-size: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Privacy Policy</h1>
+    <p class="lead">Jyotish — Vedic astrology app by Koti AI Works. Effective 9 December 2026.</p>
+    <nav>
+      <a href="index.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a href="mailto:kotiaiworks@gmail.com">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="summary">
+    <strong>The short version</strong>
+    <ul>
+      <li>Jyotish has no accounts, no sign-in and no user profiles.</li>
+      <li>Your birth details are sent to our calculation server only to build the chart you asked for, and are not stored.</li>
+      <li>Everything the app remembers — theme, language, cached panchang — lives on your phone and is removed by <em>Clear my data</em> or uninstalling.</li>
+      <li>We do not sell personal data. Ads are served by Google AdMob under its own policy.</li>
+    </ul>
+  </div>
+
+  <h2>1. Who publishes this app</h2>
+  <p>Jyotish is an independent app by <strong>Koti AI Works</strong>, India. Questions, removal requests and
+     grievances: <a href="mailto:kotiaiworks@gmail.com">kotiaiworks@gmail.com</a>.</p>
+
+  <h2>2. Information the app handles</h2>
+  <table>
+    <tr><th>What</th><th>Why it is needed</th><th>Where it lives</th></tr>
+    <tr>
+      <td>Name, birth date, birth time, chosen city (with its coordinates)</td>
+      <td>To compute a birth chart, matchmaking or panchang for that moment and place</td>
+      <td>Entered and held in the app's memory; sent to the calculation service for one request</td>
+    </tr>
+    <tr>
+      <td>Theme, language, cached panchang pages, rewarded-ad unlocks</td>
+      <td>To keep the app's settings and open it fast without re-fetching</td>
+      <td>On your device only (Android <code>SharedPreferences</code>)</td>
+    </tr>
+    <tr>
+      <td>Advertising identifiers and consent state</td>
+      <td>To serve and measure ads and to honour your consent choice</td>
+      <td>Handled by the Google Mobile Ads SDK, under Google's policy</td>
+    </tr>
+  </table>
+
+  <h2>3. What happens on our server</h2>
+  <p>The calculation service is <strong>stateless</strong>. It has no database, no user table and no file storage for
+     birth details. It receives your request over HTTPS, computes the chart with the Swiss Ephemeris, returns the
+     result and keeps nothing. Request bodies are not written to application logs.</p>
+  <p>Like every service hosted on a cloud platform, Google Cloud Run retains standard request metadata — the URL
+     path, HTTP status, timestamps and the requester's IP address — in platform logs for a limited period
+     (typically a few weeks). That metadata contains no name and no birth information.</p>
+
+  <h2>4. Location</h2>
+  <p>Jyotish does not ask for device location permission. Cities are chosen from a built-in list inside the app,
+     and only the coordinates of the city you pick are sent for the calculation.</p>
+
+  <h2>5. Advertising</h2>
+  <p>The app shows Google AdMob banner and interstitial ads, and optional rewarded ads that unlock a report.
+     AdMob may use the Android advertising ID and its own signals to choose ads, and it processes data under
+     <a href="https://policies.google.com/technologies/ads">Google's privacy policy</a>. We do not pass your name,
+     birth details or chosen city to any ad network. Before ads are requested in the EEA and UK, the app shows
+     Google's consent dialog, and you can change that choice any time under
+     <strong>Profile → Ad consent choices</strong>. The app is not directed at children and is not enrolled in
+     Google Play Families.</p>
+
+  <h2>6. Deletion — no account needed</h2>
+  <p>Because there is nothing tied to an account, you can remove everything the app has saved in three ways:</p>
+  <ul>
+    <li><strong>Profile → Clear my data</strong> erases settings and cached panchang from the device instantly.</li>
+    <li>Android <strong>Settings → Apps → Jyotish → Storage → Clear data</strong>, or uninstalling the app.</li>
+    <li>Write to us at the address above if you believe any request data is still held; there is no retained
+        record to delete, and we will confirm within 30 days.</li>
+  </ul>
+
+  <h2>7. Your rights (India DPDP Act, 2023)</h2>
+  <p>You may request access to, correction of, or erasure of your data, withdraw consent, and nominate someone to
+     exercise these rights. Grievance redressal: the same email address above, answered within 30 days.</p>
+
+  <h2>8. Security and transfers</h2>
+  <p>All traffic between the app and the calculation service uses TLS. The service is hosted outside India
+     (Google Cloud, <code>southasia</code>/<code>us-central</code> regions), so data sent for a calculation is
+     processed abroad for the duration of that single request. On-device data is protected by Android's own app
+     sandbox — keep in mind that a rooted device weakens that protection.</p>
+
+  <h2>9. Other processors</h2>
+  <ul>
+    <li>Google Cloud Run — hosts the calculation service.</li>
+    <li>Google AdMob — serves ads.</li>
+    <li>Google Play — distribution, updates and payments if you ever buy anything in-app.</li>
+  </ul>
+  <p>No analytics SDK and no crash-reporting SDK is bundled in the app.</p>
+
+  <h2>10. Children</h2>
+  <p>Jyotish is intended for adults. It does not knowingly collect information from children, and charts for a
+     child should be generated by a parent or guardian who accepts these terms.</p>
+
+  <h2>11. Changes</h2>
+  <p>If this policy changes, this page is updated and its effective date revised. Material changes will also be
+     noted in the app.</p>
+
+  <h2>12. A word about the content itself</h2>
+  <p>Astrological readings are traditional calculations offered for guidance and reflection. They are not medical,
+     legal or financial advice. See the <a href="terms.html">Terms of Use</a>.</p>
+</main>
+
+<footer>
+  <div>© 2026 Koti AI Works · Jyotish · <a href="mailto:kotiaiworks@gmail.com">kotiaiworks@gmail.com</a></div>
+</footer>
+</body>
+</html>
